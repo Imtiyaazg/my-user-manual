@@ -1,0 +1,44 @@
+WEBVTT
+
+NOTE
+Source: docs/specs/8-create-an-engaging-software-testing-animation/script.md, section 6 (CAP-1 to CAP-4 and CAP-3.0 to CAP-3.6). Cue times match the section 2 scene table of that script. Cue text is the section 6 wording, verbatim.
+
+CAP-1
+00:00:00.000 --> 00:00:10.000
+Why do we test software? Testing checks that software does what people expect, and finds problems before users do.
+
+CAP-2
+00:00:10.000 --> 00:00:20.000
+Before you serve a new dish, you taste it, compare it with what you meant to make, and adjust it. Testing software works the same way.
+
+CAP-3.0
+00:00:20.000 --> 00:00:24.000
+Software testing follows six steps, one at a time.
+
+CAP-3.1
+00:00:24.000 --> 00:00:32.000
+Step 1, Plan. Decide what the software should do and what to check.
+
+CAP-3.2
+00:00:32.000 --> 00:00:40.000
+Step 2, Write checks. Write down what the correct result should be.
+
+CAP-3.3
+00:00:40.000 --> 00:00:48.000
+Step 3, Run. Run the checks against the software.
+
+CAP-3.4
+00:00:48.000 --> 00:00:56.000
+Step 4, Find issues. Note where the result differs from what was expected.
+
+CAP-3.5
+00:00:56.000 --> 00:01:04.000
+Step 5, Fix. Change the software to correct each issue.
+
+CAP-3.6
+00:01:04.000 --> 00:01:12.000
+Step 6, Re-check. Run the checks again to confirm the fix and look for new problems.
+
+CAP-4
+00:01:12.000 --> 00:01:15.000
+The loop repeats. Testing keeps software on track.
